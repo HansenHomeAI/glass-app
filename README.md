@@ -1,4 +1,6 @@
-# Star M Ranch Viewer
+# Glass App
+
+Independent duplicate of the Star M Ranch Viewer, connected to the `HansenHomeAI/glass-app` repository.
 
 Static split-shell SOGS viewer using the High Mountain Camp shell with the latest completed Star M Ranch compressed SOGS bundle from AWS staging.
 
